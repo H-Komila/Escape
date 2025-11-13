@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <nav class="nav">
+        <div class="container">
+            <div class="nav__container">
+                <a class="nav__link nav__logo" href="#">
+                    <img class="nav__img" src="./images/logo.png" alt="">
+                </a>
+
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link active" href="#Home">Home</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#Categories">Categories</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#About">About</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#Contact">Contact</a></li>
+                </ul>
+
+                <div class="bars">
+                    <div class="bar bar-1"></div>
+                    <div class="bar bar-2"></div>
+                    <div class="bar bar-3"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ====================header============= -->
+
+
+    <header class="header" id="Home">
+        <div class="container">
+            <div class="header__container">
+                <ul class="header__list">
+                    <li class="header__item" data-aos="zoom-out-up" data-aos-duration="2000">
+                        <h1 class="header__title">Let's do it together.</h1>
+                        <p class="header__text">We travel the world in search of stories. Come along for the ride.</p>
+                        <form action="">
+                            <button class="btn" type="submit">View Latest Posts</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <div class="music-player" data-aos="zoom-out-up" data-aos-duration="2000">
+        <h3 class="music-title">🎵 Musiqa tanlang:</h3>
+        <select id="musicSelect" class="music-select">
+            <option value="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">Tinchlantiruvchi</option>
+            <option value="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3">Energiya</option>
+            <option value="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3">Yomg‘ir ovozi</option>
+        </select>
+
+        <button id="playBtn" class="music-btn">🔊 Play</button>
+        <audio id="bgMusic" loop></audio>
+    </div>
+
+
+
+    <!-- ================section===================== -->
+
+
+    <section class="section">
+        <div class="container">
+            <div class="section__container">
+                <ul class="section__list">
+                    <marquee behavior="" direction="">
+                        <li class="section__item">
+                            <a class="section__link" href="#">Nature</a>
+                            <a class="section__link" href="#">Photography</a>
+                            <a class="section__link" href="#">Relaxation</a>
+                            <a class="section__link" href="#">Vacation</a>
+                            <a class="section__link" href="#">Travel</a>
+                            <a class="section__link" href="#">Adventure</a>
+                        </li>
+                    </marquee>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================main============== -->
+
+
+    <main class="main" id="Categories">
+        <div class="container">
+            <span class="span" data-aos="zoom-out-up" data-aos-duration="2000">
+                <h1 class="title">Featured Posts</h1>
+                <hr class="hr">
+            </span>
+            <div class="main__container">
+                <div class="main__name" data-aos="zoom-out-right" data-aos-duration="2000">
+                    <ul class="main__list">
+                        <h1 class="main__title">The Road Ahead</h1>
+                        <p class="main__text">The road ahead might be paved - it might not be.</p> <br>
+                        <li class="main__item">
+                            <span class="spons">
+                                <img class="main__img" src="./images/01.png" alt="">
+                                <p class="main__text">Mat Vogels</p>
+                            </span>
+                            <span class="main__span">
+                                <p class="main__text">September 25, 2015</p>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="main__name1" data-aos="zoom-out-left" data-aos-duration="2000">
+                    <button class="main__btn">Adventure</button>
+                    <ul class="main__list1">
+                        <h1 class="main__title">From Top Down</h1>
+                        <p class="main__text">Once a year, go someplace you’ve never been before.</p> <br>
+                        <li class="main__item">
+                            <span class="spons">
+                                <img class="main__img" src="./images/02.png" alt="">
+                                <p class="main__text">William Wong</p>
+                            </span>
+                            <span class="main__span">
+                                <p class="main__text">September 25, 2015</p>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <!-- =============================content============== -->
+
+
+    <content class="content" id="About">
+        <div class="container">
+            <span class="span" data-aos="zoom-out-up" data-aos-duration="2000">
+                <h1 class="title">Most Recent</h1>
+                <hr class="hr">
+            </span>
+            <div class="content__container" data-aos="zoom-in" data-aos-duration="2000">
+                <div class="content__box">
+                    <img class="content__img" src="./images/5.png" alt="">
+                    <ul class="content__list">
+                        <h1 class="content__title">Still Standing Tall</h1>
+                        <p class="content__text">Life begins at the end of your comfort zone.</p> <br>
+                        <li class="content__item">
+                            <span class="content__span">
+                                <img class="content__image" src="./images/02.png" alt="">
+                                <p class="content__text">William Wong</p>
+                            </span>
+                            <span class="content__span1">
+                                <p class="content__text">9/25/2015</p>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="content__box">
+                    <img class="content__img" src="./images/6.png" alt="">
+                    <ul class="content__list">
+                        <h1 class="content__title">Sunny Side Up</h1>
+                        <p class="content__text">No place is ever as bad as they tell you it’s going to be.</p> <br>
+                        <li class="content__item">
+                            <span class="content__span">
+                                <img class="content__image" src="./images/01.png" alt="">
+                                <p class="content__text">Mat Vogels</p>
+                            </span>
+                            <span class="content__span1">
+                                <p class="content__text">9/25/2015</p>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="content__box">
+                    <img class="content__img" src="./images/7.png" alt="">
+                    <ul class="content__list">
+                        <h1 class="content__title">Water Falls</h1>
+                        <p class="content__text">We travel not to escape life, but for life not to escape us.</p> <br>
+                        <li class="content__item">
+                            <span class="content__span">
+                                <img class="content__image" src="./images/01.png" alt="">
+                                <p class="content__text">Mat Vogels</p>
+                            </span>
+                            <span class="content__span1">
+                                <p class="content__text">9/25/2015</p>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="content__box">
+                    <img class="content__img" src="./images/8.png" alt="">
+                    <ul class="content__list">
+                        <h1 class="content__title">Through the Mist</h1>
+                        <p class="content__text">Travel makes you see what a tiny place you occupy in the world.</p>
+                        <br>
+                        <li class="content__item">
+                            <span class="content__span">
+                                <img class="content__image" src="./images/02.png" alt="">
+                                <p class="content__text">William Wong</p>
+                            </span>
+                            <span class="content__span1">
+                                <p class="content__text">9/25/2015</p>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="content__box">
+                    <img class="content__img" src="./images/9.png" alt="">
+                    <ul class="content__list">
+                        <h1 class="content__title">Awaken Early</h1>
+                        <p class="content__text">Not all those who wander are lost.</p> <br>
+                        <li class="content__item">
+                            <span class="content__span">
+                                <img class="content__image" src="./images/01.png" alt="">
+                                <p class="content__text">Mat Vogels</p>
+                            </span>
+                            <span class="content__span1">
+                                <p class="content__text">9/25/2015</p>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="content__box">
+                    <img class="content__img" src="./images/10.png" alt="">
+                    <ul class="content__list">
+                        <h1 class="content__title">Try it Always</h1>
+                        <p class="content__text">We travel not to escape life, but for life not to escape us.</p> <br>
+                        <li class="content__item">
+                            <span class="content__span">
+                                <img class="content__image" src="./images/01.png" alt="">
+                                <p class="content__text">Mat Vogels</p>
+                            </span>
+                            <span class="content__span1">
+                                <p class="content__text">9/25/2015</p>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </content>
+
+    <!-- =======================footer=============== -->
+
+    <footer class="footer" id="Contact">
+        <div class="container">
+            <div class="footer__container">
+                <span class="span" data-aos="zoom-out-up" data-aos-duration="2000">
+                    <h1 class="footer__title">Stay in Touch</h1>
+                    <hr class="hr">
+                </span>
+                <form class="form" action="" data-aos="zoom-in" data-aos-duration="2000">
+                    <input class="input" type="email" name="email" id="email" placeholder="Enter your email address"
+                        required>
+                    <button class="footer__btn" type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <aside class="aside">
+        <div class="container">
+            <div class="page__container">
+                <a class="page__link nav__logo" href="#">
+                    <img class="page__img" src="./images/logo.png" alt="">
+                </a>
+
+                <ul class="page__list">
+                    <li class="page__item"><a class="page__link active" href="#Home">Home</a></li>
+                    <li class="page__item"><a class="page__link" href="#Categories">Categories</a></li>
+                    <li class="page__item"><a class="page__link" href="#About">About</a></li>
+                    <li class="page__item"><a class="page__link" href="#Contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
